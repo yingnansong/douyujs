@@ -1,3 +1,5 @@
+
+
 DouyuTV API Wrapper
 ===================
 
@@ -33,7 +35,7 @@ API Usage
 		console.error('Error: ' + error.toString());
 	});
 	room.on('close', function(hasError){
-		console.log('DouyuTV ChatRoom #' + roomID + ' disconnected' + hasError ? ' because of error.' : '.');
+		console.log('DouyuTV ChatRoom #' + roomID + ' disconnected' + (hasError ? ' because of error.' : '.'));
 	});
 
 	// Chat server events
@@ -43,4 +45,3 @@ API Usage
 
 	// Knock, knock ...
 	room.open();
-
